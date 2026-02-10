@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Teddy Day My Jalebi 🧸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  height:100vh;
+  background:radial-gradient(circle at top,#ffd6e8,#ff9acb);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+/* Floating Sparkles */
+.sparkle{
+  position:absolute;
+  width:6px;
+  height:6px;
+  background:rgba(255,255,255,0.8);
+  border-radius:50%;
+  animation:floatSparkle linear infinite;
+}
+
+@keyframes floatSparkle{
+  from{transform:translateY(100vh) scale(0.5);opacity:1;}
+  to{transform:translateY(-10vh) scale(1.2);opacity:0;}
+}
+
+.container{
+  text-align:center;
+  animation:fadeIn 2s ease;
+  padding:20px;
+  z-index:2;
+}
+
+.teddy{
+  position:relative;
+  width:220px;
+  height:260px;
+  margin:auto;
+  animation:float 4s ease-in-out infinite;
+}
+
+.head{
+  width:140px;
+  height:140px;
+  background:#c58b5a;
+  border-radius:50%;
+  position:absolute;
+  top:0;
+  left:40px;
+  box-shadow:inset -10px -10px 20px rgba(0,0,0,0.15);
+}
+
+.ear{
+  width:55px;
+  height:55px;
+  background:#c58b5a;
+  border-radius:50%;
+  position:absolute;
+  top:10px;
+}
+
+.ear.left{left:-25px}
+.ear.right{right:-25px}
+
+.eye{
+  width:12px;
+  height:12px;
+  background:#000;
+  border-radius:50%;
+  position:absolute;
+  top:55px;
+}
+
+.eye.left{left:40px}
+.eye.right{right:40px}
+
+.nose{
+  width:18px;
+  height:14px;
+  background:#000;
+  border-radius:50%;
+  position:absolute;
+  top:80px;
+  left:61px;
+}
+
+.body{
+  width:170px;
+  height:160px;
+  background:#c58b5a;
+  border-radius:80px;
+  position:absolute;
+  top:120px;
+  left:25px;
+}
+
+.heart{
+  position:absolute;
+  top:65px;
+  left:72px;
+  font-size:26px;
+  animation:pulse 1.5s infinite;
+}
+
+h1{
+  margin-top:30px;
+  font-size:28px;
+  color:#6b0036;
+}
+
+p{
+  max-width:340px;
+  margin:15px auto;
+  font-size:15px;
+  color:#4a0024;
+  line-height:1.7;
+  background:rgba(255,255,255,0.35);
+  padding:15px;
+  border-radius:16px;
+  backdrop-filter:blur(6px);
+}
+
+.signature{
+  margin-top:10px;
+  font-size:14px;
+  color:#6b0036;
+  font-weight:500;
+}
+
+/* Typing Effect */
+.typing{
+  margin-top:20px;
+  font-size:20px;
+  font-weight:600;
+  color:#6b0036;
+  white-space:nowrap;
+  overflow:hidden;
+  border-right:2px solid #6b0036;
+  width:0;
+  animation:typing 3s steps(25,end) forwards, blink 0.7s infinite;
+  animation-delay:3.5s;
+}
+
+@keyframes typing{
+  to{width:260px;}
+}
+
+@keyframes blink{
+  50%{border-color:transparent;}
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.25)}
+  100%{transform:scale(1)}
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sparkles -->
+<script>
+for(let i=0;i<30;i++){
+  let s=document.createElement("div");
+  s.className="sparkle";
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=(4+Math.random()*6)+"s";
+  document.body.appendChild(s);
+}
+</script>
+
+<div class="container">
+
+  <div class="teddy">
+    <div class="head">
+      <div class="ear left"></div>
+      <div class="ear right"></div>
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="nose"></div>
+    </div>
+    <div class="body">
+      <div class="heart">🤍</div>
+    </div>
+  </div>
+
+  <h1>Happy Teddy Day<br>My Jalebi 🧸💗</h1>
+
+  <p>
+    My Jalebi 😚💗<br><br>
+    Just like this little teddy, I want to be the one who stays with you in every mood — holding you close when you’re smiling and even closer when you’re silent. On this Teddy Day, I’m sending you a piece of my heart wrapped in softness, warmth, and endless care. Whenever you feel low or miss me, remember there’s someone who loves you more than words, more than distance, and more than yesterday… always you, always us 🤍🧸
+  </p>
+
+  <div class="signature">— Always Yours 💞</div>
+
+  <div class="typing">Love you Forever ♾️💗</div>
+
+</div>
+</body>
+</html>
